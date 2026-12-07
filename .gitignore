@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build, coverage, and generated export bundles
+dist/
+build/
+out/
+coverage/
+
+# Local environment secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Local SQLite WAL state store and active workspace drafts (keep content/samples/ tracked)
+workspace/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Temporary and editor files
+commit_msg.txt
+scratch_*.md
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
