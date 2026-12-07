@@ -2,7 +2,7 @@
 
 **Document Type:** Operational Snapshot
 **Authority:** Non-authoritative
-**Snapshot Phase:** Phase 0 - Specification & Governance Baseline (`DOC-001`..`DOC-006` COMPLETE)
+**Snapshot Phase:** Phase 1 - Foundation, SQLite WAL State & Canonical Contracts (`BUNDLE-001` VERIFIED DONE)
 **Repository Branch:** main
 **Remote Origin:** `https://github.com/garinarka/contentforge.git` (Private)
 **Canonical Working Tree:** `/home/garin/projects/contentforge`
@@ -15,9 +15,7 @@
 
 ## Current Status
 
-Contentforge has completed **Phase 0 (`DOC-001` through `DOC-006`)**: the complete specification-driven governance, product constitution, benchmark reverse-engineering analysis, requirements baseline, domain/editorial/compliance rules, Hub-and-Spoke COPE pipeline architecture, canonical Zod contract specifications (aligned with Webtrah Blog and Reelcraft `EpisodeSchema` v1.0), hybrid AI adapter spec, quality gate baseline, local operations workflow, 6 foundational ADRs, AI constitution, task protocol, MVP/roadmap/backlog, and `.agents/` rules and workflows.
-
-No source code has been written yet, strictly preserving the pre-code Phase 0 gate.
+Contentforge has completed **Phase 0 (`DOC-001`..`DOC-006`)** and **Phase 1 (`BUNDLE-001`: `FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`..`CONTRACT-003`)**. The Node 24 TypeScript strict workspace, `zod@4.6.7` canonical contracts (Hub `ContentBrief`, `QualityReport`, draft-locked `WebtrahArticle`, and exact Reelcraft `EpisodeSchema` v1.0 parity), `node:sqlite` WAL store + migrations + repositories, path-containment & secret-redaction security guards, and 4-stage `npm run verify` pipeline (20 passing unit tests) are verified done.
 
 ## Founding Decisions Locked (Human-Confirmed)
 
@@ -39,12 +37,13 @@ No source code has been written yet, strictly preserving the pre-code Phase 0 ga
 
 ## Completed Execution Lifecycles
 
-- **Phase 0 (`DOC-001` through `DOC-006`):** Full specification and governance baseline authored and audited.
+- **Phase 0 (`DOC-001` through `DOC-006`):** Full specification and governance baseline authored, audited, signed, and pushed to `origin/main`.
+- **Phase 1 (`BUNDLE-001`: `FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`..`CONTRACT-003`):** Node 24/TS strict/`zod@4.6.7`/ESLint/Vitest foundation, path-containment & secret-redaction guards, `node:sqlite` WAL migrations + repositories, canonical Hub/Webtrah/Reelcraft v1.0 parity contracts, `verify:hygiene`, and 5 Vitest suites (20 tests) verified done.
 
 ## Current Execution Boundary
 
-- **Active READY Tasks:** None (awaiting human review of Phase 0 baseline and explicit authorization to draft `BUNDLE-001` for Phase 1 Foundation & Canonical Contracts).
-- **Next Unblocked Workstream:** Phase 1 (`FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`, `CONTRACT-002`, `CONTRACT-003`).
+- **Active READY Tasks:** None (awaiting human push of `BUNDLE-001` and authorization to draft `BUNDLE-002` for Phase 2: State Machine, Quality Gate & Channel Adapters).
+- **Next Unblocked Workstream:** Phase 2 (`STATE-002`, `STATE-003`, `QA-001`, `QA-002`, `ADAPTER-001`, `ADAPTER-002`, `ADAPTER-003`).
 
 ## Recent Lifecycle Checkpoints
 
@@ -53,3 +52,8 @@ No source code has been written yet, strictly preserving the pre-code Phase 0 ga
 - **Code Touched:** None (pre-code Phase 0 gate).
 - **Verification:** Cross-document ID consistency and zero-em-dash audit passed.
 - **Next Gate:** Human review of Phase 0 documents and explicit authorization to draft the first `READY` task specification (`BUNDLE-001` / Phase 1 Foundation & Canonical Contracts).
+
+### Checkpoint 001 - Phase 1 Foundation, SQLite WAL State & Canonical Contracts (`BUNDLE-001`, 2026-12-08)
+- **Scope:** Bootstrapped Node 24 + TypeScript strict + `zod@4.6.7` + ESLint + Vitest workspace (`FOUND-001`, `FOUND-002`); implemented `src/security/path-guard.ts` (symlink/traversal guard), `src/security/redaction.ts`, and `scripts/verify-hygiene.ts`; implemented `node:sqlite` WAL store, `001_initial` migrations, `ClusterRepository`, and `ContentRepository` (`STATE-001`); implemented `ContentBriefSchema`, `QualityReportSchema`, `WebtrahArticleSchema` (`status: "draft"` lock), and exact Reelcraft `EpisodeSchema` v1.0 parity (`CONTRACT-001`..`CONTRACT-003`); added 5 Vitest test suites (20 tests).
+- **Verification:** `npm run verify` passed all 4 Phase 1 stages (`tsc --noEmit`, `eslint .`, 5 Vitest files / 20 tests passing in < 1s, `verify:hygiene` 63 files scanned with 0 em dashes and 0 leaks) and `git diff --check` clean.
+- **Next Gate:** Human push to `origin/main` and authorization to draft `BUNDLE-002` (Phase 2: State Machine, Cannibalization, Quality Gate & Webtrah/Reelcraft Adapters).

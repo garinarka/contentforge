@@ -46,12 +46,12 @@
 | `DOC-004` | Phase 0 | P0 | `COMPLETE` | Pipeline architecture, canonical Hub/Webtrah/Reelcraft contracts, AI spec, QA, and ops | `ADR-0001..0006` |
 | `DOC-005` | Phase 0 | P0 | `COMPLETE` | Architecture Decision Records (`ADR-0001` through `ADR-0006` + template) | `ADR-0001..0006` |
 | `DOC-006` | Phase 0 | P0 | `COMPLETE` | AI constitution, task protocol, MVP, roadmap, backlog, and `.agents/` rules/workflows | `TASK_PROTOCOL.md` |
-| `FOUND-001` | Phase 1 | P0 | `PLANNED` | `.env.example` and Node 24/TS strict/`zod@4.6.7` package bootstrap | `FR-001`, `NFR-001`, `NFR-004`, `ADR-0001` |
-| `FOUND-002` | Phase 1 | P0 | `PLANNED` | ESLint, Vitest, path-containment guard, secret redaction helper, and `npm run verify` skeleton | `NFR-002`, `NFR-004`, `NFR-005` |
-| `STATE-001` | Phase 1 | P0 | `PLANNED` | `node:sqlite` WAL store, deterministic migration `001_initial`, and cluster/content repositories | `FR-001`, `FR-003`, `FR-006`, `ADR-0001` |
-| `CONTRACT-001` | Phase 1 | P0 | `PLANNED` | Canonical `ContentBriefSchema` v1.0 + Claim Ledger + `QualityReportSchema` v1.0 | `FR-005`, `FR-006`, `ADR-0002`, `ADR-0003` |
-| `CONTRACT-002` | Phase 1 | P0 | `PLANNED` | Canonical `WebtrahArticleSchema` v1.0 (`status: "draft"` lock, SEO, internal links) | `FR-008`, `EDIT-002`, `FACT-005`, `ADR-0003` |
-| `CONTRACT-003` | Phase 1 | P0 | `PLANNED` | Strict `ReelcraftEpisodeSchema` v1.0 parity contract + parity unit tests | `FR-011`, `EDIT-007`, `FACT-003`, `FACT-004`, `ADR-0003` |
+| `FOUND-001` | Phase 1 | P0 | `COMPLETE` | `.env.example` and Node 24/TS strict/`zod@4.6.7` package bootstrap | `FR-001`, `NFR-001`, `NFR-004`, `ADR-0001` |
+| `FOUND-002` | Phase 1 | P0 | `COMPLETE` | ESLint, Vitest, path-containment guard, secret redaction helper, and `npm run verify` skeleton | `NFR-002`, `NFR-004`, `NFR-005` |
+| `STATE-001` | Phase 1 | P0 | `COMPLETE` | `node:sqlite` WAL store, deterministic migration `001_initial`, and cluster/content repositories | `FR-001`, `FR-003`, `FR-006`, `ADR-0001` |
+| `CONTRACT-001` | Phase 1 | P0 | `COMPLETE` | Canonical `ContentBriefSchema` v1.0 + Claim Ledger + `QualityReportSchema` v1.0 | `FR-005`, `FR-006`, `ADR-0002`, `ADR-0003` |
+| `CONTRACT-002` | Phase 1 | P0 | `COMPLETE` | Canonical `WebtrahArticleSchema` v1.0 (`status: "draft"` lock, SEO, internal links) | `FR-008`, `EDIT-002`, `FACT-005`, `ADR-0003` |
+| `CONTRACT-003` | Phase 1 | P0 | `COMPLETE` | Strict `ReelcraftEpisodeSchema` v1.0 parity contract + parity unit tests | `FR-011`, `EDIT-007`, `FACT-003`, `FACT-004`, `ADR-0003` |
 | `STATE-002` | Phase 2 | P0 | `PLANNED` | Content lifecycle state machine (`IDEA`..`PUBLISHED`), content-hash calculation, and stale-approval invalidation | `FR-002`, `FR-007`, `FR-020`, `ADR-0005` |
 | `STATE-003` | Phase 2 | P0 | `PLANNED` | Keyword normalization, duplicate slug guard, and Jaccard keyword cannibalization checker | `FR-004`, `EDIT-004`, `ADR-0006` |
 | `QA-001` | Phase 2 | P0 | `PLANNED` | Recursive zero-em-dash scanner, Indonesian/English anti-AI-slop phrase linter, and heading/depth analyzer | `FR-014`, `FR-015`, `EDIT-003`, `EDIT-006`, `ADR-0006` |

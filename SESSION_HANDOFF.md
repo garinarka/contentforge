@@ -2,7 +2,7 @@
 
 **Document Type:** AI Session Recovery Guide
 **Authority:** Non-authoritative
-**Current Phase:** Phase 0 - Specification & Governance Baseline COMPLETE (Awaiting Human Review & Phase 1 `BUNDLE-001` Authorization)
+**Current Phase:** Phase 1 - Foundation, SQLite WAL State & Canonical Contracts (`BUNDLE-001` VERIFIED DONE, Ready for Phase 2 `BUNDLE-002`)
 
 > This file exists so any new human or AI session can recover exact project state
 > from the repository instead of relying on chat history.
@@ -29,14 +29,14 @@ Do not reconstruct requirements from memory or chat transcripts when repository 
 
 ## Current Project Position
 
-- Phase 0 (`DOC-001` through `DOC-006`) is COMPLETE, committed with verified SSH signatures on `main`, and published to private remote `https://github.com/garinarka/contentforge.git`.
-- No application source code or `package.json` has been written yet (Phase 0 pre-code gate respected).
-- All 4 Founding Decisions are locked in `PROJECT_STATE.md`: `contentforge` identity, Local-First TypeScript CLI + SQLite WAL + Agent Workflows, Hybrid Agent-First + BYOK LLM adapters with mandatory Human Approval Gate, and Export Package + Safe Draft Push for Webtrah Blog and Reelcraft Video.
+- Phase 0 (`DOC-001`..`DOC-006`) and Phase 1 (`BUNDLE-001`: `FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`..`CONTRACT-003`) are COMPLETE.
+- Local `npm run verify` passes all 4 Phase 1 stages (`tsc --noEmit`, `eslint .`, 5 Vitest suites / 20 tests, `verify:hygiene`) cleanly.
+- All 4 Founding Decisions remain locked in `PROJECT_STATE.md`.
 
 ## Immediate Next Steps
 
-1. User reviews Phase 0 documentation in `/home/garin/projects/contentforge`.
-2. When the user says "Lanjutkan" or authorizes Phase 1, follow `.agents/workflows/full-chat-workflow.md` to draft `docs/10-planning/tasks/BUNDLE-001.md` (covering `FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`, `CONTRACT-002`, `CONTRACT-003`) and STOP for explicit `READY` approval before writing code.
+1. User pushes `BUNDLE-001` signed commits to `origin/main`.
+2. When the user says "Lanjutkan" or authorizes Phase 2, follow `.agents/workflows/full-chat-workflow.md` to draft `docs/10-planning/tasks/BUNDLE-002.md` (covering `STATE-002`, `STATE-003`, `QA-001`, `QA-002`, `ADAPTER-001`, `ADAPTER-002`, `ADAPTER-003`) and STOP for explicit `READY` approval before writing code.
 3. After MVP (`BUNDLE-001`..`BUNDLE-003`) is verified done, daily content production for Webtrah Blog and Reelcraft Video routes to `.agents/workflows/produce-content.md`.
 
 ## Recent Lifecycle Checkpoints
@@ -44,3 +44,7 @@ Do not reconstruct requirements from memory or chat transcripts when repository 
 ### Checkpoint 000 - Phase 0 Baseline Established (2026-12-07)
 - **Outcome:** Complete Phase 0 specification suite created in `/home/garin/projects/contentforge`.
 - **Blocked / Waiting On:** Human review of Phase 0 documents and authorization to draft Phase 1 `BUNDLE-001`.
+
+### Checkpoint 001 - BUNDLE-001 Verified Done (2026-12-08)
+- **Outcome:** Phase 1 Foundation, `node:sqlite` WAL State & Canonical Zod v4 Contracts (`FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`..`CONTRACT-003`) implemented and verified via `npm run verify` (20/20 Vitest tests passing, 0 lint/type/hygiene errors).
+- **Blocked / Waiting On:** Human push to `origin/main` and authorization to draft `BUNDLE-002` (Phase 2: State Machine, Quality Gate & Webtrah/Reelcraft Adapters).
