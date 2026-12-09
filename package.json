@@ -1,6 +1,6 @@
 {
   "name": "contentforge",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Specification-driven multi-channel content automation and operations engine supporting Webtrah Blog and Reelcraft Video",
@@ -8,11 +8,14 @@
     "node": ">=24.0.0"
   },
   "scripts": {
+    "cf": "tsx src/cli/index.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
+    "validate:contracts": "tsx scripts/validate-contracts.ts",
     "test": "vitest run",
+    "verify:pipeline": "tsx scripts/verify-pipeline.ts",
     "verify:hygiene": "tsx scripts/verify-hygiene.ts",
-    "verify": "npm run typecheck && npm run lint && npm run test && npm run verify:hygiene"
+    "verify": "npm run typecheck && npm run lint && npm run validate:contracts && npm run test && npm run verify:pipeline && npm run verify:hygiene"
   },
   "dependencies": {
     "zod": "4.6.7"

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-urutan-buyut-canggah",
+  "brandId": "editorial-paper",
+  "archetype": "explainer-hook",
+  "visualStyle": "neo-window",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "provenance": {
+    "voiceoverSource": "human",
+    "ttsProvider": null,
+    "visualSource": "code-motion",
+    "productClaimsVerified": true,
+    "notes": "Materi edukasi kekerabatan diverifikasi terhadap webtrah:/panduan."
+  },
+  "hook": {
+    "durationSec": 3.0,
+    "kicker": "SILSILAH KELUARGA NUSANTARA",
+    "headline": "Jangan tertukar antara Buyut, Canggah, dan Wareng",
+    "highlightWord": "Canggah",
+    "sfxOnEnter": "riser"
+  },
+  "scenes": [
+    {
+      "id": "urutan-lima-tingkat",
+      "kind": "concept-beat",
+      "durationSec": 6.5,
+      "cameraMove": "push-in",
+      "sfxOnEnter": "whoosh",
+      "payload": {
+        "kicker": "URUTAN KE ATAS",
+        "title": "Buyut tingkat 3, Canggah tingkat 4, Wareng tingkat 5",
+        "body": "Hitung mulai dari Bapak/Ibu (1), lalu Simbah (2). Di atas Simbah barulah Buyut, Canggah, dan Wareng.",
+        "highlightStat": "5 Tingkat Awal"
+      }
+    },
+    {
+      "id": "total-sepuluh-tingkat",
+      "kind": "stat-callout",
+      "durationSec": 5.5,
+      "cameraMove": "pan-right",
+      "sfxOnEnter": "tick",
+      "payload": {
+        "label": "Tradisi Silsilah Jawa Klasik",
+        "value": "10",
+        "unit": "Generasi",
+        "comparisonNote": "Berlanjut dari Udheg-udheg sampai Gropak Senthe",
+        "barPercent": 85
+      }
+    },
+    {
+      "id": "langkah-arsip-keluarga",
+      "kind": "bridge-solution",
+      "durationSec": 7.0,
+      "cameraMove": "steady-drift",
+      "sfxOnEnter": "pop",
+      "payload": {
+        "problemSummary": "Catatan kertas dan obrolan lisan sering terputus antar cabang keluarga",
+        "solutionLabel": "Mulai rapikan arsip Trah dari 3 langkah ini",
+        "keyPoints": [
+          "Tulis 3 generasi terdekat dulu",
+          "Simpan perkiraan tahun secara jujur",
+          "Catat sumber cerita sesepuh"
+        ]
+      }
+    }
+  ],
+  "audio": {
+    "voiceoverFile": null,
+    "voiceoverVolume": 1.0,
+    "bgmFile": null,
+    "bgmVolume": 0.14,
+    "bgmDuckedVolume": 0.05
+  },
+  "captions": {
+    "source": "inline",
+    "cues": [
+      { "startSec": 0.0, "endSec": 1.6, "text": "Jangan tertukar Buyut dan Canggah" },
+      { "startSec": 1.6, "endSec": 3.0, "text": "Ini urutan 5 generasi awalnya" },
+      { "startSec": 3.0, "endSec": 5.8, "text": "Tingkat satu Bapak Ibu, dua Simbah" },
+      { "startSec": 5.8, "endSec": 9.5, "text": "Lalu Buyut, Canggah, dan Wareng" },
+      { "startSec": 9.5, "endSec": 15.0, "text": "Total tradisi Jawa kenal 10 tingkat" },
+      { "startSec": 15.0, "endSec": 22.0, "text": "Rapikan mulai 3 generasi terdekat" }
+    ]
+  },
+  "affiliateOffer": {
+    "funnelStage": "tofu-education",
+    "ctaType": "none",
+    "ctaDurationSec": 3.5,
+    "ctaHeadline": "Baca bagan lengkapnya di webtrah.id/panduan",
+    "ctaSubtext": "Panduan Kekerabatan Nusantara gratis",
+    "disclosureText": "Konten edukasi",
+    "referenceProductName": "Panduan Kekerabatan Webtrah"
+  }
+}

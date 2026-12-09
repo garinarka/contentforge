@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-tws-200k-compare",
+  "brandId": "studio-slate",
+  "archetype": "vs-comparison",
+  "visualStyle": "clean-showcase",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "provenance": {
+    "voiceoverSource": "human",
+    "ttsProvider": null,
+    "visualSource": "code-motion",
+    "productClaimsVerified": true,
+    "notes": "Spek baterai dan bodi diverifikasi dari halaman resmi produk referensi."
+  },
+  "hook": {
+    "durationSec": 3.0,
+    "kicker": "KOMPARASI TWS 200 RIBUAN",
+    "headline": "Jangan salah pilih di 1 spek baterai ini",
+    "highlightWord": "1 spek",
+    "sfxOnEnter": "riser"
+  },
+  "scenes": [
+    {
+      "id": "battery-showdown",
+      "kind": "comparison-row",
+      "durationSec": 6.0,
+      "cameraMove": "push-in",
+      "sfxOnEnter": "whoosh",
+      "payload": {
+        "criterion": "Total Daya Tahan Baterai",
+        "left": { "label": "TWS Alpha", "valueText": "28 Jam", "score": 70 },
+        "right": { "label": "TWS Beta", "valueText": "40 Jam", "score": 95 },
+        "winner": "right"
+      }
+    },
+    {
+      "id": "ergonomics-showdown",
+      "kind": "comparison-row",
+      "durationSec": 6.0,
+      "cameraMove": "pan-left",
+      "sfxOnEnter": "tick",
+      "payload": {
+        "criterion": "Bobot & Kenyamanan Telinga",
+        "left": { "label": "TWS Alpha", "valueText": "3.8 gram", "score": 92 },
+        "right": { "label": "TWS Beta", "valueText": "4.6 gram", "score": 78 },
+        "winner": "left"
+      }
+    },
+    {
+      "id": "honest-verdict",
+      "kind": "verdict-split",
+      "durationSec": 6.5,
+      "cameraMove": "pull-back",
+      "sfxOnEnter": "pop",
+      "payload": {
+        "leftBestFor": "Pemakai harian bertelinga kecil yang mengutamakan bodi ringan",
+        "rightBestFor": "Komuter jarak jauh yang jarang sempat mengisi ulang casing",
+        "honestCaveat": "Keduanya belum mendukung multipoint untuk tersambung ke laptop dan HP bersamaan."
+      }
+    }
+  ],
+  "audio": {
+    "voiceoverFile": null,
+    "voiceoverVolume": 1.0,
+    "bgmFile": null,
+    "bgmVolume": 0.14,
+    "bgmDuckedVolume": 0.05
+  },
+  "captions": {
+    "source": "inline",
+    "cues": [
+      { "startSec": 0.0, "endSec": 1.6, "text": "Jangan salah pilih TWS 200 ribuan" },
+      { "startSec": 1.6, "endSec": 3.0, "text": "Beda terbesar ada di baterai" },
+      { "startSec": 3.0, "endSec": 9.0, "text": "TWS Beta tembus 40 jam total pakai" },
+      { "startSec": 9.0, "endSec": 15.0, "text": "Tapi TWS Alpha jauh lebih ringan" },
+      { "startSec": 15.0, "endSec": 21.5, "text": "Catatan: keduanya belum multipoint" }
+    ]
+  },
+  "affiliateOffer": {
+    "funnelStage": "mofu-comparison",
+    "ctaType": "link-bio",
+    "ctaDurationSec": 3.5,
+    "ctaHeadline": "Cek daftar TWS pilihan di Link Bio",
+    "ctaSubtext": "Kategori: Audio & Gadget",
+    "disclosureText": "Tautan afiliasi",
+    "referenceProductName": "TWS Alpha vs TWS Beta"
+  }
+}

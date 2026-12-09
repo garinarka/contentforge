@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-tws-200k-affiliate-pack",
+  "clusterId": "reelcraft-audio-gadget-200k",
+  "intent": "affiliate-comparison",
+  "targets": ["reelcraft-episode"],
+  "language": "id",
+  "primaryKeyword": "perbandingan tws 200 ribuan baterai awet",
+  "secondaryKeywords": ["rekomendasi tws harian 200k", "tws baterai tahan lama"],
+  "audiencePersona": "Pekerja komuter dan mahasiswa Indonesia yang mencari TWS harian kelas 200 ribuan",
+  "coreThesis": "Di kelas 200 ribuan, perbedaan terbesar ada di total daya tahan baterai casing dan kenyamanan bodi untuk pemakaian lama.",
+  "scheduledDate": "2026-12-18",
+  "claims": [
+    {
+      "id": "claim-01",
+      "category": "product-spec",
+      "statement": "TWS Alpha memiliki total baterai 28 jam (casing + earbud) dan bobot lebih ringan, sedangkan TWS Beta menawarkan total 40 jam pada uji referensi pabrikan.",
+      "sourceType": "official-pdp",
+      "sourceRef": "https://example.invalid/official-store/tws-alpha-beta-spec-sheet",
+      "verified": true,
+      "verifiedBy": "garin",
+      "verifiedAt": "2026-12-09T07:05:00Z"
+    }
+  ],
+  "reelcraftPlans": [
+    {
+      "episodeId": "2026-12-tws-200k-compare",
+      "brandId": "studio-slate",
+      "archetype": "vs-comparison",
+      "visualStyle": "clean-showcase",
+      "funnelStage": "mofu-comparison",
+      "angle": "Adu daya tahan baterai dan kenyamanan harian TWS Alpha vs TWS Beta di harga 200 ribuan",
+      "voiceoverSource": "human",
+      "ctaType": "link-bio"
+    }
+  ]
+}

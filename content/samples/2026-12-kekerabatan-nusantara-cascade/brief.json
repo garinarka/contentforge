@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-kekerabatan-nusantara-cascade",
+  "clusterId": "webtrah-kekerabatan-nusantara",
+  "intent": "heritage-education",
+  "targets": ["webtrah-blog", "reelcraft-episode"],
+  "language": "id",
+  "primaryKeyword": "istilah kekerabatan jawa buyut canggah wareng",
+  "secondaryKeywords": [
+    "urutan generasi silsilah jawa",
+    "perbedaan buyut canggah wareng",
+    "cara mencatat arsip trah keluarga"
+  ],
+  "audiencePersona": "Anggota keluarga Indonesia usia 25-55 tahun yang sedang merapikan catatan silsilah Trah lintas generasi",
+  "coreThesis": "Mengenali 10 tingkat generasi silsilah Jawa secara berurutan mencegah catatan keluarga tertukar antara garis leluhur dan keturunan.",
+  "scheduledDate": "2026-12-15",
+  "claims": [
+    {
+      "id": "claim-01",
+      "category": "historical-cultural",
+      "statement": "Urutan tingkat generasi silsilah Jawa klasik meliputi Bapak/Ibu, Simbah, Buyut, Canggah, Wareng, Udheg-udheg, Gantung Siwur, Petarangan Bobrok, hingga Gropak Senthe.",
+      "sourceType": "webtrah-internal-doc",
+      "sourceRef": "webtrah:/panduan",
+      "verified": true,
+      "verifiedBy": "garin",
+      "verifiedAt": "2026-12-09T07:00:00Z"
+    },
+    {
+      "id": "claim-02",
+      "category": "historical-cultural",
+      "statement": "Webtrah mendukung pencatatan tanggal historis yang mempertahankan ketidakpastian seperti tahun perkiraan atau rentang waktu agar fakta keluarga tidak dipaksa presisi palsu.",
+      "sourceType": "webtrah-internal-doc",
+      "sourceRef": "webtrah:README.md",
+      "verified": true,
+      "verifiedBy": "garin",
+      "verifiedAt": "2026-12-09T07:00:00Z"
+    }
+  ],
+  "webtrahPlan": {
+    "category": "panduan-silsilah",
+    "desiredWordCount": 950,
+    "internalLinkTargets": ["/panduan", "/features"],
+    "includeFaq": true
+  },
+  "reelcraftPlans": [
+    {
+      "episodeId": "2026-12-urutan-buyut-canggah",
+      "brandId": "editorial-paper",
+      "archetype": "explainer-hook",
+      "visualStyle": "neo-window",
+      "funnelStage": "tofu-education",
+      "angle": "Kenapa urutan Buyut, Canggah, dan Wareng sering tertukar saat kumpul keluarga besar",
+      "voiceoverSource": "human",
+      "ctaType": "none"
+    }
+  ]
+}
