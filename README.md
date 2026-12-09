@@ -2,7 +2,7 @@
 
 **Specification-Driven Multi-Channel Content Automation & Operations Engine for Webtrah & Reelcraft**
 
-**Current Phase:** Phase 0 - Specification & Governance Baseline (`DOC-001`..`DOC-006` COMPLETE, Ready for Phase 1 `BUNDLE-001`)
+**Current Phase:** MVP `v0.1.0` COMPLETE - Ready for Daily Producer Mode (`/produce-content`) Operations
 
 ---
 
@@ -62,7 +62,7 @@ All development is governed by specification-driven engineering. Start with [AGE
 
 ---
 
-## 5. Planned CLI Workflow (Post-Phase 1 Implementation)
+## 5. Quick Start (Daily Content Operations & Verification)
 
 ```bash
 # 1. Create a new canonical brief (or cascade brief for Webtrah + Reelcraft)

@@ -59,13 +59,13 @@
 | `ADAPTER-001` | Phase 2 | P0 | `COMPLETE` | Webtrah Blog Adapter (`article.md` + frontmatter, `article.json`, JSON-LD, internal links, Draft-Only HTTP Push client) | `FR-008`, `FR-009`, `FR-010`, `FACT-005`, `ADR-0002`, `ADR-0005` |
 | `ADAPTER-002` | Phase 2 | P0 | `COMPLETE` | Reelcraft Episode Adapter (`episode.json`, `voiceover-script.md`, `social-captions.md`, `handoff-manifest.json`, path-guarded workspace copy) | `FR-011`, `FR-012`, `FR-013`, `FACT-004`, `FACT-006`, `NFR-005` |
 | `ADAPTER-003` | Phase 2 | P1 | `COMPLETE` | 1-to-Many COPE Cascade coordinator linking parent `ContentBrief` to Webtrah + 1..N Reelcraft projections | `FR-007`, `ADR-0002` |
-| `AI-001` | Phase 3 | P0 | `PLANNED` | Agent-Driven context packet compiler (`cf packet`) and `local-notes` zero-API research provider | `FR-017`, `FR-019`, `ADR-0004` |
-| `AI-002` | Phase 3 | P1 | `PLANNED` | Pluggable BYOK `LlmProviderAdapter` registry + native-`fetch` adapters (`gemini`, `openai`, `anthropic`, `openrouter`) with 1-retry Zod repair & secret redaction | `FR-018`, `NFR-004`, `NFR-006`, `ADR-0004` |
-| `AI-003` | Phase 3 | P1 | `PLANNED` | `ResearchProvider` interface & ingestion helper into `brief.json` notes/claims (always marking unverified claims `verified: false`) | `FR-019`, `FACT-001`, `ADR-0004` |
-| `CLI-001` | Phase 3 | P0 | `PLANNED` | Unified `cf` CLI core commands (`init`, `cluster:*`, `brief:*`, `packet`, `status`, `calendar`) with `--json` output | `FR-003`, `FR-021`, `ADR-0001` |
-| `CLI-002` | Phase 3 | P0 | `PLANNED` | Pipeline & governance CLI commands (`project`, `qa`, `approve`, `reject`, `export`, `mark-published`) enforcing mandatory human approval gate | `FR-010`, `FR-013`, `FR-020`, `FR-021`, `ADR-0005` |
-| `QA-003` | Phase 3 | P0 | `PLANNED` | `validate:contracts`, `verify:pipeline`, `verify:hygiene`, and complete 6-stage `npm run verify` integration | `NFR-002`, `NFR-003`, `NFR-004`, `NFR-005`, `NFR-007` |
-| `OPS-001` | Phase 3 | P1 | `PLANNED` | Two Indonesian reference sample fixtures (Webtrah+Reelcraft heritage cascade + Reelcraft affiliate comparison) & verified Producer Mode workflow | `FR-017`, `FR-022`, `LOCAL_CONTENT_OPS_WORKFLOW.md` |
+| `AI-001` | Phase 3 | P0 | `COMPLETE` | Agent-Driven context packet compiler (`cf packet`) and `local-notes` zero-API research provider | `FR-017`, `FR-019`, `ADR-0004` |
+| `AI-002` | Phase 3 | P1 | `COMPLETE` | Pluggable BYOK `LlmProviderAdapter` registry + native-`fetch` adapters (`gemini`, `openai`, `anthropic`, `openrouter`) with 1-retry Zod repair & secret redaction | `FR-018`, `NFR-004`, `NFR-006`, `ADR-0004` |
+| `AI-003` | Phase 3 | P1 | `COMPLETE` | `ResearchProvider` interface & ingestion helper into `brief.json` notes/claims (always marking unverified claims `verified: false`) | `FR-019`, `FACT-001`, `ADR-0004` |
+| `CLI-001` | Phase 3 | P0 | `COMPLETE` | Unified `cf` CLI core commands (`init`, `cluster:*`, `brief:*`, `packet`, `status`, `calendar`) with `--json` output | `FR-003`, `FR-021`, `ADR-0001` |
+| `CLI-002` | Phase 3 | P0 | `COMPLETE` | Pipeline & governance CLI commands (`project`, `qa`, `approve`, `reject`, `export`, `mark-published`) enforcing mandatory human approval gate | `FR-010`, `FR-013`, `FR-020`, `FR-021`, `ADR-0005` |
+| `QA-003` | Phase 3 | P0 | `COMPLETE` | `validate:contracts`, `verify:pipeline`, `verify:hygiene`, and complete 6-stage `npm run verify` integration | `NFR-002`, `NFR-003`, `NFR-004`, `NFR-005`, `NFR-007` |
+| `OPS-001` | Phase 3 | P1 | `COMPLETE` | Two Indonesian reference sample fixtures (Webtrah+Reelcraft heritage cascade + Reelcraft affiliate comparison) & verified Producer Mode workflow | `FR-017`, `FR-022`, `LOCAL_CONTENT_OPS_WORKFLOW.md` |
 | `V1-001` | Phase 4 | P2 | `DEFERRED` | Localhost Web Review & Editorial Calendar UI over SQLite WAL | `SCOPE.md` |
 | `V1-002` | Phase 4 | P2 | `DEFERRED` | Optional pluggable SERP / Google Search Console `ResearchProvider` adapter | `SCOPE.md` |
 | `V1-003` | Phase 4 | P2 | `DEFERRED` | Post-handoff Reelcraft CLI validate/render runner (`--render-reelcraft`) | `SCOPE.md` |

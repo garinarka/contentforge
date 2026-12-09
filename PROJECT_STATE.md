@@ -2,7 +2,7 @@
 
 **Document Type:** Operational Snapshot
 **Authority:** Non-authoritative
-**Snapshot Phase:** Phase 2 - State Machine, Cannibalization Guard, Quality Gate & Channel Adapters (`BUNDLE-002` VERIFIED DONE)
+**Snapshot Phase:** Phase 3 - MVP `v0.1.0` COMPLETE (`BUNDLE-003` VERIFIED DONE - Ready for Daily Producer Mode)
 **Repository Branch:** main
 **Remote Origin:** `https://github.com/garinarka/contentforge.git` (Private)
 **Canonical Working Tree:** `/home/garin/projects/contentforge`
@@ -15,7 +15,7 @@
 
 ## Current Status
 
-Contentforge has completed **Phase 0 (`DOC-001`..`DOC-006`)**, **Phase 1 (`BUNDLE-001`)**, and **Phase 2 (`BUNDLE-002`: `STATE-002`, `STATE-003`, `QA-001`, `QA-002`, `ADAPTER-001`..`ADAPTER-003`)**. The full domain core is operational and verified across 10 Vitest suites (33 tests): content-hash-bound lifecycle & approval gate, duplicate/Jaccard cannibalization guard, deterministic 10-blocker Quality Gate (`QA-BLK-001`..`010` + anti-slop/SEO scoring), Webtrah Blog bundle & Draft-Only HTTP Push client, Reelcraft v1.0 episode adapter & safe workspace handoff, and 1-to-Many COPE cascade coordinator.
+Contentforge has completed its entire **MVP (`v0.1.0`) delivery lifecycle** across **Phase 0 (`DOC-001`..`DOC-006`)**, **Phase 1 (`BUNDLE-001`)**, **Phase 2 (`BUNDLE-002`)**, and **Phase 3 (`BUNDLE-003`)**. The local-first Hub-and-Spoke COPE content automation engine is fully operational: `node:sqlite` WAL store & migrations, canonical Zod v4 contracts (`zod@4.6.7`, cross-verified against Reelcraft's real `EpisodeSchema` v1.0), content-hash-bound Human Approval Gate, duplicate/Jaccard cannibalization checker, deterministic 10-blocker Quality Gate (`QA-BLK-001`..`010` + anti-slop/SEO scoring), Webtrah Blog bundle & Draft-Only HTTP Push client, Reelcraft v1.0 episode adapter & safe workspace handoff, Hybrid AI layer (Agent-Driven Rp 0 context packets + 4 native-`fetch` BYOK adapters), unified `cf` CLI with `--json`, 2 Indonesian reference samples, full 6-stage `npm run verify`, and Producer Mode (`.agents/workflows/produce-content.md`).
 
 ## Founding Decisions Locked (Human-Confirmed)
 
@@ -40,11 +40,12 @@ Contentforge has completed **Phase 0 (`DOC-001`..`DOC-006`)**, **Phase 1 (`BUNDL
 - **Phase 0 (`DOC-001` through `DOC-006`):** Full specification and governance baseline authored, audited, signed, and pushed to `origin/main`.
 - **Phase 1 (`BUNDLE-001`: `FOUND-001`, `FOUND-002`, `STATE-001`, `CONTRACT-001`..`CONTRACT-003`):** Node 24/TS strict/`zod@4.6.7`/ESLint/Vitest foundation, path-containment & secret-redaction guards, `node:sqlite` WAL migrations + repositories, canonical Hub/Webtrah/Reelcraft v1.0 parity contracts, `verify:hygiene`, and 5 Vitest suites (20 tests) verified done.
 - **Phase 2 (`BUNDLE-002`: `STATE-002`, `STATE-003`, `QA-001`, `QA-002`, `ADAPTER-001`..`ADAPTER-003`):** Content-hash-bound lifecycle & human approval gate, duplicate/Jaccard cannibalization checker, deterministic Quality Gate (`QA-BLK-001`..`010`, anti-slop, SEO, internal links, Reelcraft compliance), Webtrah Blog bundle & Draft-Only HTTP push, Reelcraft episode bundle & safe workspace handoff, 1-to-Many cascade coordinator, and 5 new Vitest suites (33 total tests) verified done.
+- **Phase 3 (`BUNDLE-003`: `AI-001`..`003`, `CLI-001`..`002`, `QA-003`, `OPS-001`, `v0.1.0`):** Hybrid AI context packets, `local-notes` research provider, 4 pluggable BYOK LLM adapters (`gemini`, `openai`, `anthropic`, `openrouter`), unified `cf` CLI (`init`, `cluster:*`, `brief:*`, `packet`, `project`, `qa`, `approve`, `reject`, `export`, `mark-published`, `status`, `calendar`), 2 Indonesian reference samples (cross-verified against Reelcraft's real `EpisodeSchema`), `validate:contracts`, `verify:pipeline`, and full 6-stage `npm run verify` (12 Vitest suites / 36 tests) verified done.
 
 ## Current Execution Boundary
 
-- **Active READY Tasks:** None (awaiting human push of `BUNDLE-002` and authorization to draft `BUNDLE-003` for Phase 3 MVP `v0.1.0`: Hybrid AI, Unified `cf` CLI, Reference Samples & Producer Mode).
-- **Next Unblocked Workstream:** Phase 3 (`AI-001`, `AI-002`, `AI-003`, `CLI-001`, `CLI-002`, `QA-003`, `OPS-001`).
+- **Active READY Tasks:** None (all MVP `P0`/`P1` backlog items are `COMPLETE`).
+- **Operational Mode:** Ready for daily Producer Mode (`/produce-content`) operations for Webtrah Blog and Reelcraft Video; Phase 4 (`V1-001`..`V1-005`) remains deferred until real weekly usage justifies V1 expansion.
 
 ## Recent Lifecycle Checkpoints
 
@@ -63,3 +64,8 @@ Contentforge has completed **Phase 0 (`DOC-001`..`DOC-006`)**, **Phase 1 (`BUNDL
 - **Scope:** Implemented `src/state/lifecycle.ts` (SHA-256 canonical hashing, allowed transitions, `recordQaRun`, `approveBrief`, `rejectBrief`, `syncContentHash` stale-approval invalidation, fail-closed `assertApprovedForExport`, `recordExport`, `markPublished`) and `src/state/cannibalization.ts` (`STATE-002`, `STATE-003`); implemented deterministic `src/quality/` (`antislop.ts`, `seo-linter.ts`, `compliance-gate.ts`, `runner.ts` covering `QA-BLK-001`..`010` + scored deductions, `QA-001`, `QA-002`); implemented `src/adapters/webtrah/` (`jsonld-builder.ts`, `bundle-builder.ts`, `draft-push.client.ts`), `src/adapters/reelcraft/` (`script-builder.ts`, `captions-builder.ts`, `manifest-builder.ts`, `workspace-handoff.ts`), and 1-to-Many `src/adapters/cascade.ts` (`ADAPTER-001`..`003`); added 5 new Vitest suites (`lifecycle`, `cannibalization`, `quality.gate`, `webtrah.adapter`, `reelcraft.adapter`).
 - **Verification:** `npm run verify` passed all 4 stages (`tsc --noEmit`, `eslint .`, 10 Vitest files / 33 tests passing in < 1s, `verify:hygiene` 87 files scanned with 0 em dashes and 0 leaks) and `git diff --check` clean.
 - **Next Gate:** Human push to `origin/main` and authorization to draft `BUNDLE-003` (Phase 3 MVP `v0.1.0`: Hybrid AI, Unified `cf` CLI, Reference Samples & 6-stage `npm run verify`).
+
+### Checkpoint 003 - Phase 3 MVP `v0.1.0` Release (`BUNDLE-003`, 2026-12-09)
+- **Scope:** Implemented `src/ai/` (`context-packet.ts`, `local-notes.provider.ts`, `gemini`/`openai`/`anthropic`/`openrouter` native-`fetch` BYOK adapters, `registry.ts` with 1-retry Zod repair, `AI-001`..`003`); implemented unified `cf` CLI (`src/cli/env.ts`, `args.ts`, `workspace.ts`, `runner.ts`, `index.ts`, `CLI-001`, `CLI-002`); created 2 verified Indonesian reference samples (`content/samples/2026-12-kekerabatan-nusantara-cascade/` and `content/samples/2026-12-tws-200k-affiliate-pack/`, `OPS-001`); added `scripts/validate-contracts.ts`, `scripts/verify-pipeline.ts`, bumped `package.json` to `0.1.0` with full 6-stage `npm run verify` (`QA-003`); added `tests/ai.adapters.test.ts` and `tests/cli.e2e.test.ts`.
+- **Verification:** Full 6-stage `npm run verify` passed uninterrupted (`tsc --noEmit`, `eslint .`, `validate:contracts` 2/2 samples passing, 12 Vitest files / 36 tests passing, `verify:pipeline` 10 output artifacts + fail-closed approval gate verified, `verify:hygiene` 112 files scanned with 0 em dashes and 0 leaks), both sample `episode.json` files cross-verified cleanly against Reelcraft's production `EpisodeSchema`, and `git diff --check` clean.
+- **Next Gate:** Human push to `origin/main`; Contentforge `v0.1.0` is production-ready for daily Producer Mode (`/produce-content`) operations.
